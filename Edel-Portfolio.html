@@ -1,0 +1,885 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, viewport-fit=cover"
+        />
+        <title>Edel — Portfolio</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Sora:wght@300;500;700&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="style.css" />
+        <script>
+            if (!matchMedia("(prefers-reduced-motion:reduce)").matches)
+                document.documentElement.className = "js";
+        </script>
+    </head>
+    <body>
+        <canvas id="swarm"></canvas>
+        <nav>
+            <b class="bx nav-brand">edel.dev</b>
+            <div class="bx nav-links">
+                <a href="#about">Tentang</a><a href="#work">Proyek</a
+                ><a href="#education">Pendidikan</a
+                ><a href="#experience">Pengalaman</a
+                ><a href="#contact">Kontak</a>
+            </div>
+        </nav>
+        <main>
+            <section class="hero">
+                <div class="av bx hero-avatar">
+                    <img
+                        id="pfp"
+                        alt="Foto profil Edel"
+                        src="fotogue/gue_no_bg.png"
+                    />
+                </div>
+                <h1 id="title" class="bx hero-title">
+                    <small class="hi">Hii Kenalinn Saya Edel Dan Saya Seorang</small>IT
+                    Developer<span class="o">&amp; AI Builder</span>
+                </h1> 
+                <p class="bx hero-description">
+                    Saya IT Developer &amp; yang bisa bikin web, nge-setup AI agent, dan ngotomasiin kerjaan berulang menggunakan n8n atau tools lainnya.
+                </p>
+                <div class="bx hero-actions">
+                    <a class="btn" href="#work">Lihat proyek ↓</a>
+                    <button class="btn replay-button" id="replay" type="button">
+                        Replay
+                    </button>
+                </div>
+            </section>
+            <div class="wrap">
+                <svg
+                    class="wave"
+                    viewBox="0 0 1200 70"
+                    preserveAspectRatio="none"
+                >
+                    <path
+                        fill="rgba(255,255,255,.18)"
+                        d="M0 35 Q150 0 300 35 T600 35 T900 35 T1200 35 V70 H0Z"
+                    /></svg
+                ><svg
+                    class="wave b"
+                    viewBox="0 0 1200 70"
+                    preserveAspectRatio="none"
+                >
+                    <path
+                        fill="rgba(255,255,255,.14)"
+                        d="M0 40 Q150 70 300 40 T600 40 T900 40 T1200 40 V70 H0Z"
+                    />
+                </svg>
+            </div>
+            <section id="about" class="about">
+                <h2 class="rv">Tentang</h2>
+                <p class="rv">
+                    Gue fokus di web fullstack dan integrasi AI. Sehari-hari
+                    kerja sebagai developer sambil kuliah, jadi terbiasa ngatur
+                    prioritas dan nulis kode yang gampang di-maintain.
+                </p>
+                <div
+                    class="skill-logos"
+                    aria-label="Bahasa dan teknologi yang dikuasai"
+                >
+                    <span
+                        class="skill-logo"
+                        data-label="C#"
+                        role="img"
+                        aria-label="C sharp"
+                    >
+                        <img
+                            crossorigin="anonymous"
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"
+                            alt=""
+                            aria-hidden="true"
+                            width="40"
+                            height="40"
+                            loading="lazy"
+                            decoding="async"
+                        />
+                    </span>
+                    <span
+                        class="skill-logo"
+                        data-label="C++"
+                        role="img"
+                        aria-label="C plus plus"
+                    >
+                        <img
+                            crossorigin="anonymous"
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg"
+                            alt=""
+                            aria-hidden="true"
+                            width="40"
+                            height="40"
+                            loading="lazy"
+                            decoding="async"
+                        />
+                    </span>
+                    <span
+                        class="skill-logo"
+                        data-label="Python"
+                        role="img"
+                        aria-label="Python"
+                    >
+                        <img
+                            crossorigin="anonymous"
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                            alt=""
+                            aria-hidden="true"
+                            width="40"
+                            height="40"
+                            loading="lazy"
+                            decoding="async"
+                        />
+                    </span>
+                    <span
+                        class="skill-logo"
+                        data-label="PHP"
+                        role="img"
+                        aria-label="PHP"
+                    >
+                        <img
+                            crossorigin="anonymous"
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"
+                            alt=""
+                            aria-hidden="true"
+                            width="40"
+                            height="40"
+                            loading="lazy"
+                            decoding="async"
+                        />
+                    </span>
+                    <span
+                        class="skill-logo"
+                        data-label="Laravel"
+                        role="img"
+                        aria-label="Laravel"
+                    >
+                        <img
+                            crossorigin="anonymous"
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg"
+                            alt=""
+                            aria-hidden="true"
+                            width="40"
+                            height="40"
+                            loading="lazy"
+                            decoding="async"
+                        />
+                    </span>
+                    <span
+                        class="skill-logo"
+                        data-label="MySQL"
+                        role="img"
+                        aria-label="MySQL"
+                    >
+                        <img
+                            crossorigin="anonymous"
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
+                            alt=""
+                            aria-hidden="true"
+                            width="40"
+                            height="40"
+                            loading="lazy"
+                            decoding="async"
+                        />
+                    </span>
+                    <span
+                        class="skill-logo"
+                        data-label="JavaScript"
+                        role="img"
+                        aria-label="JavaScript"
+                    >
+                        <img
+                            crossorigin="anonymous"
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+                            alt=""
+                            aria-hidden="true"
+                            width="40"
+                            height="40"
+                            loading="lazy"
+                            decoding="async"
+                        />
+                    </span>
+                    <span
+                        class="skill-logo"
+                        data-label="HTML"
+                        role="img"
+                        aria-label="HTML5"
+                    >
+                        <img
+                            crossorigin="anonymous"
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+                            alt=""
+                            aria-hidden="true"
+                            width="40"
+                            height="40"
+                            loading="lazy"
+                            decoding="async"
+                        />
+                    </span>
+                    <span
+                        class="skill-logo"
+                        data-label="CSS"
+                        role="img"
+                        aria-label="CSS3"
+                    >
+                        <img
+                            crossorigin="anonymous"
+                            src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+                            alt=""
+                            aria-hidden="true"
+                            width="40"
+                            height="40"
+                            loading="lazy"
+                            decoding="async"
+                        />
+                    </span>
+                </div>
+            </section>
+            <section id="work">
+                <h2 class="rv">Proyek</h2>
+                <div class="grid">
+                    <article class="card rv">
+                        <a href="https://github.com/edelLynn/company-profile-pt.mitra_sepakat_mandiri.git"
+                            ><h3>Company Profile PT. Mitra Sepakat Mandiri</h3>
+                            <p>
+                                Project web company profile yang saya buat untuk PT. Mitra Sepakat Mandiri.
+                            </p>
+                            <small>Html Css JavaScript ↗</small></a
+                        >
+                    </article>
+                    <article class="card rv">
+                        <a
+                            href="https://github.com/edelLynn/golden-gate-invoice"
+                            ><h3>golden-gate-invoice</h3>
+                            <p>Aplikasi invoice yang tercatat di GitHub saya.</p>
+                            <small>Python · GitHub ↗</small></a
+                        >
+                    </article>
+                    <article class="card rv">
+                        <a href="https://github.com/edelLynn/goldengate-web3"
+                            ><h3>goldengate-web3</h3>
+                            <p>Project web3 yang ada di GitHub saya.</p>
+                            <small>JavaScript · GitHub ↗</small></a
+                        >
+                    </article>
+                </div>
+            </section>
+            <section id="education" class="timeline-section">
+                <h2 class="rv">Pendidikan</h2>
+                <div class="timeline rv" data-swarm="frame">
+                    <article class="timeline-item rv">
+                        <span class="timeline-dot"></span>
+                        <div>
+                            <small>2025 — sekarang</small>
+                            <h3>University of Jember</h3>
+                            <p>Informatics</p>
+                            <span class="timeline-skills"
+                                >PHP · MySQL · C# · C++ · Python · AI · Prompt
+                                Engineering · Web Design</span
+                            >
+                        </div>
+                    </article>
+                    <article class="timeline-item rv">
+                        <span class="timeline-dot"></span>
+                        <div>
+                            <small>Riwayat pendidikan</small>
+                            <h3>SMK Adi Sanggoro</h3>
+                            <p>Keahlian web development</p>
+                            <span class="timeline-skills"
+                                >PHP · Laravel · MySQL · Web Development</span
+                            >
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <section id="experience" class="timeline-section">
+                <h2 class="rv">Pengalaman</h2>
+                <div class="timeline rv" data-swarm="frame">
+                    <article class="timeline-item rv">
+                        <span class="timeline-dot"></span>
+                        <div>
+                            <small>Jan 2026 — Mei 2026 · Remote</small>
+                            <h3>Junior Software Engineer</h3>
+                            <p>PT Niaga Humma Komoditi · Freelance</p>
+                            <span class="timeline-skills"
+                                >Web Development · Web Design · PHP · Laravel ·
+                                MySQL · Prompt Engineering</span
+                            >
+                        </div>
+                    </article>
+                    <article class="timeline-item rv">
+                        <span class="timeline-dot"></span>
+                        <div>
+                            <small>Agt 2023 — Okt 2023 · On-site</small>
+                            <h3>Junior Software Engineer</h3>
+                            <p>Bogor Megaswara 100.8 FM · Internship</p>
+                            <span class="timeline-skills"
+                                >Web Development · Web Design · PHP · Laravel ·
+                                MySQL</span
+                            >
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <section id="contact">
+                <h2 class="rv">Kontak</h2>
+                <p class="rv contact-note">
+                    Ada proyek atau mau kolaborasi? Hubungi gue lewat salah satu
+                    tautan di bawah.
+                </p>
+                <div class="links rv">
+                    <a class="btn" href="mailto:edelprasetyoo@gmail.com"
+                        >Email</a
+                    ><a class="btn" href="https://github.com/edelLynn">GitHub</a
+                    ><a
+                        class="btn"
+                        href="https://www.linkedin.com/in/edel-prasetyo-b0b631387"
+                        >LinkedIn</a
+                    >
+                </div>
+            </section>
+        </main>
+        <footer>© 2026 Edel</footer>
+        <script>
+(function () {
+    var c = document.getElementById("swarm"),
+        g = c && c.getContext("2d");
+    if (!c || !g) return;
+    var dpr = Math.min(devicePixelRatio || 1, 1.5),
+        low = (navigator.hardwareConcurrency || 4) <= 4,
+        MAXP = low ? 160 : 320,
+        W, H;
+    var mq = matchMedia("(prefers-reduced-motion: reduce)"),
+        reduce = mq.matches;
+
+    // sprite gelembung (ambient) + sprite titik terang (saat membangun)
+    var bub = document.createElement("canvas");
+    bub.width = bub.height = 96;
+    (function () {
+        var p = bub.getContext("2d"), r = 48;
+        var a = p.createRadialGradient(r, r, r * 0.5, r, r, r);
+        a.addColorStop(0, "rgba(255,255,255,0.05)");
+        a.addColorStop(0.75, "rgba(190,240,255,0.18)");
+        a.addColorStop(0.93, "rgba(255,255,255,0.8)");
+        a.addColorStop(1, "rgba(255,255,255,0.95)");
+        p.fillStyle = a; p.beginPath(); p.arc(r, r, r - 1, 0, 7); p.fill();
+        var h = p.createRadialGradient(33, 31, 1, 33, 31, 15);
+        h.addColorStop(0, "rgba(255,255,255,.95)");
+        h.addColorStop(1, "rgba(255,255,255,0)");
+        p.fillStyle = h; p.beginPath(); p.arc(33, 31, 15, 0, 7); p.fill();
+    })();
+    var dot = document.createElement("canvas");
+    dot.width = dot.height = 48;
+    (function () {
+        var p = dot.getContext("2d"), r = 24;
+        var a = p.createRadialGradient(r, r, 0, r, r, r);
+        a.addColorStop(0, "rgba(255,255,255,1)");
+        a.addColorStop(0.35, "rgba(200,250,255,.95)");
+        a.addColorStop(1, "rgba(125,243,225,0)");
+        p.fillStyle = a; p.beginPath(); p.arc(r, r, r, 0, 7); p.fill();
+    })();
+
+    var P = [], builds = [], mx = -999, my = -999, raf, last = 0;
+
+    function mk() {
+        var r = 3 + Math.pow(Math.random(), 2.2) * 20;
+        return {
+            x: Math.random() * (W || 1000), y: Math.random() * (H || 700),
+            vx: 0, vy: 0, r: r, baseR: r, tx: 0, ty: 0,
+            seed: Math.random() * 6.28, sw: (Math.random() < 0.5 ? -1 : 1) * (0.3 + Math.random() * 0.7),
+            b: null, arrived: false, start: 0
+        };
+    }
+    function finish(b, cb) {
+        var i = builds.indexOf(b);
+        if (i < 0) return;
+        builds.splice(i, 1);
+        b.ps.forEach(function (p) {
+            p.b = null; p.arrived = false; p.r = p.baseR;
+            p.vx = (Math.random() - 0.5) * 3; p.vy = -0.5 - Math.random() * 1.5;
+        });
+        if (cb && b.onDone) b.onDone();
+    }
+    function size() {
+        var ow = W || innerWidth, oh = H || innerHeight;
+        W = innerWidth; H = innerHeight;
+        c.width = W * dpr; c.height = H * dpr;
+        g.setTransform(dpr, 0, 0, dpr, 0, 0);
+        if (!P.length) { for (var i = 0; i < MAXP; i++) P.push(mk()); }
+        else P.forEach(function (p) { p.x = p.x / ow * W; p.y = p.y / oh * H; });
+        builds.slice().forEach(function (b) { finish(b, true); });
+    }
+    size();
+
+    function freeList() { return P.filter(function (p) { return !p.b; }); }
+    window.swarmBuild = {
+        maxParticles: MAXP,
+        free: function () { return freeList().length; },
+        build: function (points, onDone) {
+            if (reduce || !points.length) { if (onDone) onDone(); return { cancel: function () {} }; }
+            var fr = freeList();
+            if (fr.length < Math.min(points.length, 24)) return null;
+            var n = Math.min(points.length, fr.length), pts = points;
+            if (pts.length > n) pts = Array.from({ length: n }, function (_, i) { return points[Math.floor(i * points.length / n)]; });
+            var cx = 0, cy = 0;
+            pts.forEach(function (q) { cx += q.x; cy += q.y; });
+            cx /= n; cy /= n;
+            fr.sort(function (a, b) { return Math.hypot(a.x - cx, a.y - cy) - Math.hypot(b.x - cx, b.y - cy); });
+            fr = fr.slice(0, n).sort(function (a, b) { return a.x - b.x || a.y - b.y; });
+            pts = pts.slice().sort(function (a, b) { return a.x - b.x || a.y - b.y; });
+            var b = { ps: fr, remaining: n, settled: 0, onDone: onDone };
+            var now = performance.now();
+            fr.forEach(function (p, i) {
+                p.tx = pts[i].x; p.ty = pts[i].y; p.b = b; p.arrived = false;
+                p.r = Math.min(p.baseR, 3.4); p.start = now + Math.random() * 260;
+            });
+            builds.push(b);
+            return { cancel: function () { finish(b, false); } };
+        },
+        cancel: function () { builds.slice().forEach(function (b) { finish(b, false); }); },
+        finale: function () {
+            P.forEach(function (p) {
+                if (p.b) return;
+                p.vy = -(2 + Math.random() * 5); p.vx = (Math.random() - 0.5) * 4;
+            });
+        }
+    };
+
+    addEventListener("resize", size);
+    addEventListener("pointermove", function (e) { mx = e.clientX; my = e.clientY; });
+
+    function ambient(p, t) {
+        var dx = mx - p.x, dy = my - p.y, d = Math.sqrt(dx * dx + dy * dy);
+        if (mx > 0 && d < 280 && d > 1) {
+            var f = (1 - d / 280) * 0.0009;
+            p.vx += dx * f; p.vy += dy * f;
+        }
+        p.vx += Math.sin(t * 0.00045 + p.seed) * 0.004;
+        p.vy -= 0.006 + p.baseR * 0.0002;
+        p.vx *= 0.985; p.vy *= 0.985;
+        p.x += p.vx; p.y += p.vy;
+        if (p.x < -60) p.x = W + 60; if (p.x > W + 60) p.x = -60;
+        if (p.y < -60) p.y = H + 60; if (p.y > H + 60) p.y = -60;
+    }
+    function draw(t) {
+        if (t - last < (low && !builds.length ? 33 : 16)) { raf = requestAnimationFrame(draw); return; }
+        last = t;
+        g.clearRect(0, 0, W, H);
+        for (var i = 0; i < P.length; i++) {
+            var p = P[i], b = p.b;
+            if (b && t >= p.start) {
+                var dx = p.tx - p.x, dy = p.ty - p.y, d = Math.sqrt(dx * dx + dy * dy);
+                var sw = (-dy / (d + 1)) * p.sw * Math.min(d, 160) * 0.012,
+                    sw2 = (dx / (d + 1)) * p.sw * Math.min(d, 160) * 0.012;
+                p.vx = (p.vx + dx * 0.03 + sw) * 0.8;
+                p.vy = (p.vy + dy * 0.03 + sw2) * 0.8;
+                p.x += p.vx; p.y += p.vy;
+                if (d < 2.2 && Math.abs(p.vx) + Math.abs(p.vy) < 0.6) {
+                    p.x = p.tx; p.y = p.ty;
+                    if (!p.arrived) { p.arrived = true; b.remaining--; }
+                }
+            } else ambient(p, t);
+            if (b) {
+                g.globalAlpha = 1;
+                var s = p.r * 2.6;
+                g.drawImage(dot, p.x - s, p.y - s, s * 2, s * 2);
+            } else {
+                g.globalAlpha = 0.55;
+                g.drawImage(bub, p.x - p.r, p.y - p.r, p.r * 2, p.r * 2);
+            }
+        }
+        g.globalAlpha = 1;
+        for (var j = builds.length - 1; j >= 0; j--) {
+            var bb = builds[j];
+            if (bb.remaining <= 0) {
+                if (!bb.settled) bb.settled = t;
+                else if (t - bb.settled > 110) finish(bb, true);
+            } else bb.settled = 0;
+        }
+        raf = requestAnimationFrame(draw);
+    }
+    function run() { last = 0; raf = requestAnimationFrame(draw); }
+    if (reduce) { draw(1000); cancelAnimationFrame(raf); } else run();
+    document.addEventListener("visibilitychange", function () {
+        if (document.hidden) cancelAnimationFrame(raf); else if (!reduce) run();
+    });
+    mq.addEventListener("change", function (e) {
+        reduce = e.matches;
+        if (reduce) { window.swarmBuild.cancel(); cancelAnimationFrame(raf); draw(1000); cancelAnimationFrame(raf); }
+        else if (!document.hidden) run();
+    });
+})();
+</script>
+<script>
+(function () {
+    var mqr = matchMedia("(prefers-reduced-motion: reduce)"), reduce = mqr.matches;
+    var els = Array.from(document.querySelectorAll(".bx, .rv, .skill-logo, footer"));
+    var lead = document.getElementById("title");
+    if (lead && els.indexOf(lead) > -1) { els.splice(els.indexOf(lead), 1); els.unshift(lead); }
+    var order = new Map(els.map(function (el, i) { return [el, i]; }));
+    var footer = document.querySelector("footer");
+    var built = new Set(), queued = new Set(), running = new Set(), queue = [], observer;
+    var gen = 0, tid = 0, speed = 1, SPEEDS = [1, 2, 4, 0.5], si = 0, sound = false, ac;
+    var done = 0, total = 0, finished = false, touring = false, tourTimer, MAXC = 4;
+    var low = (navigator.hardwareConcurrency || 4) <= 4, NA = low ? 10 : 16;
+    var COLORS = ["#ff5a5f", "#ff9f1c", "#ffd23f", "#2ec47a", "#14b8d4", "#3b82f6", "#8b5cf6", "#ec4899", "#f97316", "#22c55e", "#06b6d4", "#6366f1", "#e11d48", "#eab308", "#10b981", "#a855f7"];
+    var LET = "ABMRIKSTDNEFHJLP", BLUE = "#0d99ff";
+
+    var css = document.createElement("style");
+    css.textContent =
+        "#agents{position:fixed;inset:0;pointer-events:none;z-index:60;overflow:hidden;transition:opacity .8s}#agents.off .ag{opacity:0}.ag{position:absolute;left:0;top:0;will-change:transform;transition:opacity .8s}" +
+        ".ag svg{position:absolute;overflow:visible;filter:drop-shadow(0 1px 2px rgba(0,0,0,.4))}" +
+        ".sel{position:absolute;border:1px solid " + BLUE + ";background:rgba(13,153,255,.07)}.sel i{position:absolute;width:7px;height:7px;background:#fff;border:1px solid " + BLUE + ";transform:translate(-50%,-50%)}" +
+        ".sel b{position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:7px;background:" + BLUE + ";color:#fff;font:600 11px/1 Inter,system-ui,sans-serif;padding:4px 7px;border-radius:3px;white-space:nowrap}" +
+        ".skel{position:absolute;background:rgba(255,255,255,.16);transition:opacity .3s}.caret{position:absolute;width:2px;border-radius:1px}" +
+        "#hud{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:70;display:flex;align-items:center;gap:12px;padding:9px 12px 9px 14px;border-radius:14px;background:rgba(24,26,29,.94);color:#e8eaed;font:500 12px/1 Inter,system-ui,sans-serif;border:1px solid rgba(255,255,255,.1);box-shadow:0 8px 30px rgba(0,0,0,.35);white-space:nowrap;max-width:calc(100vw - 16px)}" +
+        "#hud .hav{display:flex}#hud .hav i{width:19px;height:19px;border-radius:50%;font:700 10px/19px Inter,system-ui,sans-serif;font-style:normal;text-align:center;color:#fff;margin-left:-5px;border:1.5px solid #181a1d}#hud .hav i:first-child{margin-left:0}" +
+        "#hud u{width:1px;height:16px;background:rgba(255,255,255,.2)}#hud .bar{width:70px;height:3px;background:rgba(255,255,255,.18);border-radius:2px;overflow:hidden}#hud .bar i{display:block;height:100%;width:0;background:" + BLUE + ";transition:width .25s}" +
+        "#hud button{background:rgba(255,255,255,.1);border:0;color:inherit;border-radius:8px;padding:7px 11px;cursor:pointer;font:inherit}#hud button:hover{background:rgba(255,255,255,.18)}" +
+        "@media(max-width:640px){#hud .hav,#hud .hs{display:none}#hud{gap:8px;padding:8px 10px}}";
+    document.head.appendChild(css);
+
+    var layer = document.createElement("div");
+    layer.id = "agents"; layer.setAttribute("aria-hidden", "true");
+    document.body.appendChild(layer);
+
+    // ---------- util ----------
+    function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
+    function ease(k) { return k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2; }
+    function sleep(ms) { var g = gen; return new Promise(function (r) { setTimeout(r, ms / speed); }); }
+    function tween(ms, fn, ez) {
+        var g = gen; ms = Math.max(16, ms / speed);
+        return new Promise(function (res) {
+            var t0 = performance.now();
+            (function f(now) {
+                if (g !== gen) { res(); return; }
+                var k = clamp((now - t0) / ms, 0, 1);
+                fn(ez ? ez(k) : k);
+                if (k < 1) requestAnimationFrame(f); else res();
+            })(t0);
+        });
+    }
+
+    // ---------- agents ----------
+    var W = innerWidth, H = innerHeight;
+    addEventListener("resize", function () { W = innerWidth; H = innerHeight; });
+    function Agent(i) {
+        this.i = i; this.color = COLORS[i % COLORS.length]; this.task = 0; this.shape = "";
+        var s = Math.random() * 4 | 0;
+        this.x = s === 0 ? -60 : s === 1 ? W + 60 : Math.random() * W;
+        this.y = s === 2 ? -60 : s === 3 ? H + 60 : Math.random() * H;
+        this.vx = (W / 2 - this.x) * 0.3; this.vy = (H / 2 - this.y) * 0.3; this.rot = 0;
+        this.w = document.createElement("div"); this.w.className = "ag"; layer.appendChild(this.w);
+        this.setShape("arrow"); this.place();
+    }
+    Agent.prototype.setShape = function (s) {
+        if (this.shape === s) return; this.shape = s; var c = this.color, h;
+        if (s === "arrow") h = '<svg width="24" height="24" viewBox="0 0 24 24" style="left:-3px;top:-2px"><path d="M3 2.5L3 17.5L7.2 13.6L10 20L12.6 18.9L9.9 12.6L15.6 12.4Z" fill="' + c + '" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/></svg>';
+        else if (s === "cross") h = '<svg width="24" height="24" viewBox="0 0 24 24" style="left:-12px;top:-12px"><path d="M12 4v16M4 12h16" stroke="#fff" stroke-width="4.6" stroke-linecap="round"/><path d="M12 4v16M4 12h16" stroke="' + c + '" stroke-width="2" stroke-linecap="round"/></svg>';
+        else h = '<svg width="24" height="24" viewBox="0 0 24 24" style="left:-12px;top:-12px"><path d="M9 4h6M12 4v16M9 20h6" stroke="#fff" stroke-width="4.6" stroke-linecap="round"/><path d="M9 4h6M12 4v16M9 20h6" stroke="' + c + '" stroke-width="2" stroke-linecap="round"/></svg>';
+        this.w.innerHTML = h;
+    };
+    Agent.prototype.place = function () {
+        this.w.style.transform = "translate(" + this.x.toFixed(1) + "px," + this.y.toFixed(1) + "px) rotate(" + this.rot.toFixed(3) + "rad)";
+    };
+    var agents = [], attr = { x: W / 2, y: H / 2 }, hud;
+    function ensureAgents() { while (agents.length < NA) agents.push(new Agent(agents.length)); }
+    function freeAgents() { return agents.filter(function (a) { return !a.task; }); }
+    function takeAgent(id, x, y) {
+        var f = freeAgents();
+        if (!f.length) return null;
+        f.sort(function (a, b) { return Math.hypot(a.x - x, a.y - y) - Math.hypot(b.x - x, b.y - y); });
+        f[0].task = id; return f[0];
+    }
+    function release(a, id) { if (a && a.task === id) { a.task = 0; a.setShape("arrow"); } }
+
+    function baseTarget() {
+        var el = queue[0];
+        if (el) { var r = el.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2 }; }
+        return { x: W / 2, y: H / 2 };
+    }
+    function flock(a, dt) {
+        var sx = 0, sy = 0, cx = 0, cy = 0, vx = 0, vy = 0, n = 0, ax = 0, ay = 0;
+        for (var i = 0; i < agents.length; i++) {
+            var o = agents[i]; if (o === a || o.task) continue;
+            var dx = o.x - a.x, dy = o.y - a.y, d = Math.sqrt(dx * dx + dy * dy);
+            if (d < 190) { n++; cx += o.x; cy += o.y; vx += o.vx; vy += o.vy; if (d < 34 && d > 0) { sx -= dx / d * (34 - d); sy -= dy / d * (34 - d); } }
+        }
+        if (n) { cx /= n; cy /= n; vx /= n; vy /= n; ax += (cx - a.x) * 0.9 + (vx - a.vx) * 2.2; ay += (cy - a.y) * 0.9 + (vy - a.vy) * 2.2; }
+        ax += sx * 16; ay += sy * 16;
+        var tx = attr.x - a.x, ty = attr.y - a.y, td = Math.sqrt(tx * tx + ty * ty) || 1;
+        ax += tx / td * 300; ay += ty / td * 300;
+        if (a.x < -30) ax += 400; if (a.x > W + 30) ax -= 400; if (a.y < -30) ay += 400; if (a.y > H + 30) ay -= 400;
+        a.vx += ax * dt; a.vy += ay * dt;
+        var sp = Math.sqrt(a.vx * a.vx + a.vy * a.vy) || 1, ns = clamp(sp, 150, 380);
+        a.vx = a.vx / sp * ns; a.vy = a.vy / sp * ns;
+        a.x += a.vx * dt; a.y += a.vy * dt;
+        var want = Math.atan2(a.vy, a.vx) + 2.356, df = want - a.rot;
+        df = Math.atan2(Math.sin(df), Math.cos(df));
+        a.rot += df * Math.min(1, dt * 9);
+    }
+    var lastT = 0, tm = 0, raf;
+    function loop(now) {
+        var dt = Math.min(0.05, (now - lastT) / 1000 || 0.016); lastT = now; tm += dt * speed;
+        var b = baseTarget();
+        attr.x = clamp(b.x + Math.cos(tm * 0.6) * 240, 40, W - 40);
+        attr.y = clamp(b.y + Math.sin(tm * 0.85) * 140, 40, H - 40);
+        for (var i = 0; i < agents.length; i++) { var a = agents[i]; if (!a.task) flock(a, dt * speed); a.place(); }
+        raf = requestAnimationFrame(loop);
+    }
+
+    // ---------- overlay helpers ----------
+    function makeSel() {
+        var d = document.createElement("div"); d.className = "sel";
+        d.innerHTML = [[0, 0], [50, 0], [100, 0], [100, 50], [100, 100], [50, 100], [0, 100], [0, 50]].map(function (p) { return '<i style="left:' + p[0] + "%;top:" + p[1] + '%"></i>'; }).join("") + "<b></b>";
+        layer.appendChild(d); return d;
+    }
+    function setSel(d, l, t, w, h) {
+        d.style.left = l + "px"; d.style.top = t + "px"; d.style.width = w + "px"; d.style.height = h + "px";
+        d.lastChild.textContent = Math.round(w) + " \u00D7 " + Math.round(h);
+    }
+    function clearOverlay() { Array.from(layer.querySelectorAll(".sel,.skel,.caret")).forEach(function (n) { n.remove(); }); }
+
+    function hasBox(n) {
+        var cs = getComputedStyle(n);
+        var bw = [cs.borderTopWidth, cs.borderRightWidth, cs.borderBottomWidth, cs.borderLeftWidth].some(function (v) { return parseFloat(v) > 0; });
+        var m = /rgba?\(([^)]+)\)/.exec(cs.backgroundColor), al = 0;
+        if (m) { var q = m[1].split(","); al = q.length > 3 ? parseFloat(q[3]) : 1; }
+        return bw || al > 0.02;
+    }
+    function textOnly(el) {
+        if (el.querySelector("img,svg,button,canvas")) return false;
+        if (hasBox(el)) return false;
+        var kids = el.querySelectorAll("*");
+        for (var i = 0; i < kids.length && i < 60; i++) if (hasBox(kids[i])) return false;
+        return !!el.textContent.trim();
+    }
+    function layerCount(el) {
+        var n = 1;
+        Array.from(el.querySelectorAll("*")).slice(0, 80).forEach(function (c) {
+            var own = Array.from(c.childNodes).some(function (x) { return x.nodeType === 3 && x.nodeValue.trim(); });
+            if (c.tagName === "IMG" || own || hasBox(c)) n++;
+        });
+        return n;
+    }
+    function textLines(el) {
+        var out = [], tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), n;
+        while ((n = tw.nextNode())) {
+            if (!n.nodeValue.trim()) continue;
+            var r = document.createRange(); r.selectNodeContents(n);
+            Array.from(r.getClientRects()).forEach(function (rc) { if (rc.width > 1 && rc.height > 1) out.push({ l: rc.left, t: rc.top, w: rc.width, h: rc.height }); });
+        }
+        out.sort(function (a, b) { return Math.abs(a.t - b.t) < 4 ? a.l - b.l : a.t - b.t; });
+        return out;
+    }
+    function show(el) {
+        el.style.transition = "none"; el.style.visibility = "visible"; el.style.opacity = "1";
+        el.style.transform = "none"; el.style.pointerEvents = ""; built.add(el);
+        requestAnimationFrame(function () { el.style.transition = ""; });
+    }
+    function hide(el) { el.style.opacity = "0"; el.style.transform = "none"; el.style.pointerEvents = "none"; el.style.clipPath = ""; }
+    function blip() {
+        if (!sound || !ac) return;
+        var o = ac.createOscillator(), g = ac.createGain(), t = ac.currentTime;
+        o.type = "sine"; o.frequency.value = [523, 587, 659, 784, 880][Math.random() * 5 | 0];
+        g.gain.setValueAtTime(0.03, t); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.14);
+        o.connect(g); g.connect(ac.destination); o.start(t); o.stop(t + 0.15);
+    }
+
+    // ---------- flight ----------
+    function flyTo(a, x, y, shape) {
+        if (shape) a.setShape(shape);
+        var x0 = a.x, y0 = a.y, dx = x - x0, dy = y - y0, dist = Math.sqrt(dx * dx + dy * dy) || 1;
+        var nx = -dy / dist, ny = dx / dist, arc = (Math.random() < 0.5 ? -1 : 1) * dist * 0.22;
+        var p1x = x0 + dx * 0.3 + nx * arc, p1y = y0 + dy * 0.3 + ny * arc, p2x = x0 + dx * 0.72 + nx * arc * 0.5, p2y = y0 + dy * 0.72 + ny * arc * 0.5;
+        var ms = clamp(300 + dist * 0.8, 380, 1050);
+        return tween(ms, function (k) {
+            var u = 1 - k, px = u * u * u * x0 + 3 * u * u * k * p1x + 3 * u * k * k * p2x + k * k * k * x,
+                py = u * u * u * y0 + 3 * u * u * k * p1y + 3 * u * k * k * p2y + k * k * k * y;
+            var tx = 3 * u * u * (p1x - x0) + 6 * u * k * (p2x - p1x) + 3 * k * k * (x - p2x),
+                ty = 3 * u * u * (p1y - y0) + 6 * u * k * (p2y - p1y) + 3 * k * k * (y - p2y);
+            var mr = Math.atan2(ty, tx) + 2.356, df = Math.atan2(Math.sin(mr - a.rot), Math.cos(mr - a.rot));
+            var tgt = a.shape === "arrow" ? 0 : 0, f = clamp((k - 0.7) / 0.3, 0, 1);
+            a.vx = tx / (ms / 1000 / speed); a.vy = ty / (ms / 1000 / speed);
+            a.x = px; a.y = py;
+            var rr = a.rot + df * 0.35; a.rot = rr * (1 - f) + tgt * f;
+        }, ease);
+    }
+
+    // ---------- membangun satu elemen ----------
+    async function typeIn(el, a, rect, id, g) {
+        var lines = textLines(el);
+        if (!lines.length) { show(el); return; }
+        var tot = lines.reduce(function (s, l) { return s + l.w; }, 0), dur = clamp(tot / 0.7, 380, 1700);
+        var car = document.createElement("div"); car.className = "caret"; car.style.background = a.color; layer.appendChild(car);
+        a.setShape("ibeam");
+        el.style.clipPath = "path('M0 0')"; el.style.transition = "none";
+        el.style.visibility = "visible"; el.style.opacity = "1"; el.style.transform = "none"; el.style.pointerEvents = "";
+        var pad = Math.max(6, Math.round(lines[0].h * 0.14));
+        await tween(dur, function (k) {
+            var cur = k * tot, acc = 0, p = "", cx = lines[0].l, cy = lines[0].t, ch = lines[0].h;
+            for (var i = 0; i < lines.length; i++) {
+                var L = lines[i], w = 0;
+                if (cur >= acc + L.w) w = L.w; else if (cur > acc) w = cur - acc;
+                if (w > 0) { p += "M" + (L.l - rect.left - pad) + " " + (L.t - rect.top - pad) + "h" + (w + pad * 2) + "v" + (L.h + pad * 2) + "h-" + (w + pad * 2) + "z"; cx = L.l + w; cy = L.t; ch = L.h; }
+                acc += L.w;
+            }
+            el.style.clipPath = "path('" + (p || "M0 0") + "')";
+            car.style.left = cx + "px"; car.style.top = cy + "px"; car.style.height = ch + "px";
+            a.x = cx + 6; a.y = cy + ch * 0.58; a.rot = 0;
+        });
+        el.style.clipPath = ""; car.remove(); show(el);
+    }
+    async function buildEl(el) {
+        var g = gen, id = ++tid, a, b, sel, skel;
+        var rect = el.getBoundingClientRect();
+        if (rect.width < 2 || rect.height < 2 || rect.bottom <= 0 || rect.top >= innerHeight) { show(el); countDone(el); return; }
+        try {
+            a = takeAgent(id, rect.left, rect.top);
+            if (!a) { show(el); countDone(el); return; }
+            if (rect.width * rect.height > 45000 && freeAgents().length > 2) b = takeAgent(id, rect.right, rect.top);
+            await flyTo(a, rect.left, rect.top, "cross");
+            if (g !== gen) return;
+            sel = makeSel(); setSel(sel, rect.left, rect.top, 0, 0);
+            skel = document.createElement("div"); skel.className = "skel";
+            skel.style.left = rect.left + "px"; skel.style.top = rect.top + "px"; skel.style.width = rect.width + "px"; skel.style.height = rect.height + "px";
+            skel.style.borderRadius = (parseFloat(getComputedStyle(el).borderTopLeftRadius) || 6) + "px"; skel.style.opacity = "0";
+            layer.appendChild(skel);
+            await Promise.all([
+                tween(Math.min(650, 240 + Math.max(rect.width, rect.height) * 0.5), function (k) {
+                    var w = rect.width * k, h = rect.height * k;
+                    setSel(sel, rect.left, rect.top, w, h); a.x = rect.left + w; a.y = rect.top + h; a.rot = 0;
+                }, ease),
+                b ? flyTo(b, rect.right, rect.top, "cross") : null
+            ]);
+            if (g !== gen) return;
+            a.setShape("arrow"); if (b) b.setShape("arrow"); skel.style.opacity = "1";
+            if (textOnly(el)) await typeIn(el, a, rect, id, g);
+            else {
+                show(el);
+                if (el.animate) el.animate([{ opacity: 0, transform: "scale(.985)" }, { opacity: 1, transform: "none" }], { duration: 380 / speed, easing: "ease-out" });
+                await sleep(300);
+            }
+            if (g !== gen) return;
+            skel.style.opacity = "0"; blip(); countDone(el);
+            await sleep(240);
+        } finally {
+            if (sel) sel.remove(); if (skel) skel.remove();
+            release(a, id); release(b, id);
+        }
+    }
+    function countDone(el) {
+        done += layerCount(el); updateHud();
+        if (el === footer && window.swarmBuild) window.swarmBuild.finale();
+    }
+    function checkDone() {
+        if (finished || built.size < els.length || running.size) return;
+        finished = true; done = total; updateHud();
+        setTimeout(function () { if (finished) layer.classList.add("off"); }, 2600 / speed);
+    }
+    function pump() {
+        while (running.size < MAXC && queue.length && freeAgents().length) {
+            var el = queue.shift(); queued.delete(el);
+            if (built.has(el) || running.has(el)) continue;
+            running.add(el);
+            (function (target, g) {
+                buildEl(target).catch(function () { show(target); }).then(function () {
+                    if (g !== gen) return;
+                    running.delete(target); pump(); checkDone();
+                });
+            })(el, gen);
+        }
+    }
+
+    // ---------- HUD ----------
+    function buildHud() {
+        hud = document.createElement("div"); hud.id = "hud"; hud.setAttribute("role", "status");
+        hud.innerHTML = '<span class="hav">' + COLORS.slice(0, 5).map(function (c, i) { return '<i style="background:' + c + '">' + LET[i] + "</i>"; }).join("") + '</span><span class="hn"><b>' + NA + '</b> agents</span><u class="hs"></u><span><b id="hd">0</b> / <span id="ht">0</span> layers</span><span class="bar"><i id="hb"></i></span><button type="button" id="hTour">Tour</button><button type="button" id="hSpd">1\u00D7</button><button type="button" id="hSnd" aria-label="Suara">\uD83D\uDD07</button><button type="button" id="hX" aria-label="Lewati animasi">\u2715</button>';
+        document.body.appendChild(hud);
+        hud.querySelector("#hTour").addEventListener("click", toggleTour);
+        hud.querySelector("#hSpd").addEventListener("click", function () { si = (si + 1) % SPEEDS.length; speed = SPEEDS[si]; this.textContent = speed + "\u00D7"; });
+        hud.querySelector("#hSnd").addEventListener("click", function () {
+            sound = !sound; this.textContent = sound ? "\uD83D\uDD0A" : "\uD83D\uDD07";
+            if (sound && !ac) { try { ac = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { ac = null; } }
+        });
+        hud.querySelector("#hX").addEventListener("click", skipAll);
+    }
+    function updateHud() {
+        if (!hud) return;
+        hud.querySelector("#hd").textContent = Math.min(done, total);
+        hud.querySelector("#ht").textContent = total;
+        hud.querySelector("#hb").style.width = total ? Math.min(100, done / total * 100) + "%" : "0";
+    }
+
+    // ---------- tour / skip / replay ----------
+    function stopTour() { touring = false; clearInterval(tourTimer); var b = hud && hud.querySelector("#hTour"); if (b) b.textContent = "Tour"; }
+    function toggleTour() {
+        if (touring) { stopTour(); return; }
+        touring = true; hud.querySelector("#hTour").textContent = "Stop";
+        tourTimer = setInterval(function () {
+            if (running.size || queue.length) return;
+            var maxY = document.documentElement.scrollHeight - innerHeight;
+            if (scrollY >= maxY - 4) { stopTour(); return; }
+            scrollBy({ top: Math.round(innerHeight * 0.5), behavior: "smooth" });
+        }, 650);
+    }
+    ["wheel", "touchstart", "keydown", "pointerdown"].forEach(function (ev) {
+        addEventListener(ev, function (e) { if (touring && !(e.target.closest && e.target.closest("#hud"))) stopTour(); }, { passive: true });
+    });
+    function skipAll() {
+        gen++; stopTour(); running.clear(); queue = []; queued.clear(); clearOverlay();
+        els.forEach(show); if (observer) observer.disconnect();
+        agents.forEach(function (a) { a.task = 0; }); layer.classList.add("off");
+        if (hud) hud.style.display = "none"; finished = true;
+    }
+    function resetAll() {
+        if (reduce) return;
+        gen++; stopTour(); running.clear(); queue = []; queued.clear(); built.clear(); done = 0; finished = false;
+        clearOverlay(); layer.classList.remove("off"); els.forEach(hide);
+        agents.forEach(function (a) { a.task = 0; a.setShape("arrow"); });
+        if (hud) hud.style.display = ""; updateHud();
+        observer.disconnect();
+        var de = document.documentElement, sb = de.style.scrollBehavior;
+        de.style.scrollBehavior = "auto"; window.scrollTo(0, 0); de.style.scrollBehavior = sb;
+        setTimeout(function () { els.forEach(function (el) { observer.observe(el); }); }, 150);
+    }
+    var replay = document.getElementById("replay");
+    if (replay) replay.addEventListener("click", resetAll);
+
+    mqr.addEventListener("change", function (e) { reduce = e.matches; if (reduce) skipAll(); });
+
+    // ---------- start ----------
+    if (reduce || !("IntersectionObserver" in window)) {
+        els.forEach(show); layer.remove(); return;
+    }
+    els.forEach(hide);
+    total = els.reduce(function (s, el) { return s + layerCount(el); }, 0);
+    ensureAgents(); buildHud(); updateHud();
+    raf = requestAnimationFrame(loop);
+    document.addEventListener("visibilitychange", function () {
+        if (document.hidden) cancelAnimationFrame(raf); else { lastT = performance.now(); raf = requestAnimationFrame(loop); }
+    });
+    observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+            var el = en.target;
+            if (en.isIntersecting) { if (!built.has(el) && !queued.has(el) && !running.has(el)) { queued.add(el); queue.push(el); } }
+            else if (queued.has(el)) { queue = queue.filter(function (q) { return q !== el; }); queued.delete(el); }
+        });
+        queue.sort(function (a, b) { return order.get(a) - order.get(b); });
+        pump();
+    }, { threshold: 0.01, rootMargin: "0px 0px -6% 0px" });
+    els.forEach(function (el) { observer.observe(el); });
+    document.addEventListener("focusin", function (e) {
+        var el = els.find(function (it) { return it === e.target || it.contains(e.target); });
+        if (!el || built.has(el) || running.has(el)) return;
+        queue = queue.filter(function (q) { return q !== el; }); queued.delete(el); show(el); observer.unobserve(el);
+    });
+})();
+</script>
+    </body>
+</html>
